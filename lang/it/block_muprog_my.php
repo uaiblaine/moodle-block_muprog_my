@@ -26,7 +26,7 @@
 
 defined('MOODLE_INTERNAL') || die();
 
-$string['muprog_my:addinstance'] = 'Aggiungere blocco I miei programmi alla Dashboard';
+$string['muprog_my:addinstance'] = 'Aggiungere blocco I miei programmi';
 $string['muprog_my:myaddinstance'] = 'Aggiungere blocco I miei programmi alla Dashboard';
 $string['pluginname'] = 'I miei programmi';
 $string['privacy:metadata'] = 'Il blocco I miei programmi non memorizza dati.';

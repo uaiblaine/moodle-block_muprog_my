@@ -30,7 +30,7 @@
 
 defined('MOODLE_INTERNAL') || die();
 
-$string['muprog_my:addinstance'] = 'Ajouter un bloc Mes programmes au tableau de bord';
+$string['muprog_my:addinstance'] = 'Ajouter un bloc Mes programmes';
 $string['muprog_my:myaddinstance'] = 'Ajouter un bloc Mes programmes au tableau de bord';
 $string['pluginname'] = 'Mes programmes';
 $string['privacy:metadata'] = 'Le bloc Mes programmes n’enregistre lui-même aucune donnée.';

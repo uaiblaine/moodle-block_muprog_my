@@ -30,7 +30,7 @@
 
 defined('MOODLE_INTERNAL') || die();
 
-$string['muprog_my:addinstance'] = 'Añadir un nuevo bloque Mis programas al Área personal';
+$string['muprog_my:addinstance'] = 'Añadir un nuevo bloque Mis programas';
 $string['muprog_my:myaddinstance'] = 'Añadir un nuevo bloque Mis programas al Área personal';
 $string['pluginname'] = 'Mis programas';
 $string['privacy:metadata'] = 'El bloque Mis programas no almacena datos por sí mismo.';
