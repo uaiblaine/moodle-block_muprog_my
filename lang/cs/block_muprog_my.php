@@ -26,7 +26,7 @@
 
 defined('MOODLE_INTERNAL') || die();
 
-$string['muprog_my:addinstance'] = 'Přidat nový blok Moje programy na nástěnku';
+$string['muprog_my:addinstance'] = 'Přidat nový blok Moje programy';
 $string['muprog_my:myaddinstance'] = 'Přidat nový blok Moje programy na nástěnku';
 $string['pluginname'] = 'Moje programy';
 $string['privacy:metadata'] = 'Blok Moje programy sám neukládá žádná data.';

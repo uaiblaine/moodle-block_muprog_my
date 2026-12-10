@@ -27,7 +27,7 @@
 
 defined('MOODLE_INTERNAL') || die();
 
-$string['muprog_my:addinstance'] = 'Add a new My programs block to Dashboard';
+$string['muprog_my:addinstance'] = 'Add a new My programs block';
 $string['muprog_my:myaddinstance'] = 'Add a new My programs block to Dashboard';
 $string['pluginname'] = 'My programs';
 $string['privacy:metadata'] = 'My programs block does not store data itself.';

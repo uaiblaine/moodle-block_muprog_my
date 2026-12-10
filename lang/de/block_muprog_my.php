@@ -30,7 +30,7 @@
 
 defined('MOODLE_INTERNAL') || die();
 
-$string['muprog_my:addinstance'] = 'Neuen Block \'Meine Programme\' im Dashboard hinzufügen';
+$string['muprog_my:addinstance'] = 'Neuen Block \'Meine Programme\' hinzufügen';
 $string['muprog_my:myaddinstance'] = 'Neuen Block \'Meine Programme\' im Dashboard hinzufügen';
 $string['pluginname'] = 'Meine Programme';
 $string['privacy:metadata'] = 'Der Block „Meine Programme“ speichert selbst keine Daten.';
