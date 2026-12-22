@@ -7,12 +7,29 @@
 #   description: |
 #     What the plugin does, and who it is for.
 name: My programs
-summary: Optional block for the Programs plugin — fully open source under GPL 3.0. Part of the MuTMS suite.
+summary: Dashboard block listing programs of the current user with dates, progress and status. Part of the MuTMS suite.
+description: |
+  A simple block for Moodle™ LMS that shows learners the programs they are allocated to,
+  typically added to the Dashboard.
+
+  - Program start, due and end dates for each allocated program
+  - Progress and program status, including overdue programs
+  - Links to program details with program content and completion dates
+  - Link to the Universal catalogue when it is available
+
+  Part of the [MuTMS suite](https://github.com/mutms) of open source plugins for Moodle™ LMS,
+  commercial support is available.
+screenshots:
+  - path: .camp/screenshots/dashboard.png
+    caption: My programs block on the Dashboard
+  - path: .camp/screenshots/program.png
+    caption: Program details opened from the block
 # Disclosure labels — all that apply:
 #   fully-free | freemium | paid-service | external-account
 #   donation-supported | commercial-support-available
 labels:
   - fully-free
+  - commercial-support-available
 links:
   docs: https://github.com/mutms/moodle-block_muprog_my#readme
   issues: https://github.com/mutms/moodle-block_muprog_my/issues
